@@ -6,6 +6,9 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## Unreleased
 
+- New app icon: a meeple on a die.
+- Requires Android 7.0 or later; Android 6.0 is no longer supported.
+
 ## 2.0.2
 
 - A result needs at least two fingers on the screen; a single finger no longer wins by itself.
