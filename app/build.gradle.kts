@@ -16,11 +16,13 @@ val releaseKeystore = providers.environmentVariable("KMWAZI_KEYSTORE").orNull
 
 android {
     namespace = "com.github.asm0dey.kmwazi"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         applicationId = "com.github.asm0dey.kmwazi"
-        minSdk = 23
+        minSdk = 24
         targetSdk = 37
         versionCode = 6
         versionName = "2.0.2"
