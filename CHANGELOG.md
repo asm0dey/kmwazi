@@ -6,6 +6,8 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## Unreleased
 
+## 2.1.0
+
 - New app icon: a meeple on a die.
 - Requires Android 7.0 or later; Android 6.0 is no longer supported.
 

@@ -1,0 +1,1 @@
+New app icon: a meeple on a die. Kmwazi now needs Android 7.0 or later.

@@ -1,0 +1,1 @@
+Neues App-Symbol: ein Meeple auf einem Würfel. Kmwazi benötigt jetzt Android 7.0 oder neuer.
