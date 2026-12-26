@@ -13,8 +13,10 @@ plugins {
 kotlin {
     android {
         namespace = "com.github.asm0dey.kmwazi.shared"
-        compileSdk = 37
-        minSdk = 23
+        compileSdk {
+            version = release(37) { minorApiLevel = 1 }
+        }
+        minSdk = 24
         androidResources.enable = true
     }
     jvm("desktop")
